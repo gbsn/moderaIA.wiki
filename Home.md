@@ -11,8 +11,8 @@ Usando apoio do Google Gemini IA Studios<br><br>
 
 Sistemas de Produção
 -
-IDE Visual Studio Code
-Linguagem Principal Python
-LLM Local Ollama
-TTX Murf.IA
-Repositório GitHub projeto #moderaIA
+IDE Visual Studio Code<br>
+Linguagem Principal Python<br>
+LLM Local Ollama<br>
+TTX Murf.IA<br>
+Repositório GitHub projeto #moderaIA<br>
