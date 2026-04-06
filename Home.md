@@ -5,10 +5,12 @@ Um projeto de Moderador de IA para live do oQuasi, que usará Python e tecnologi
 
 Pesquisa de Ambientação
 -
-Inspiração: Miyauti / https://www.youtube.com/@Miyauti / Shogum
-Primeiro noção de organização e sistemas: https://www.youtube.com/watch?v=Lc6h-Ks1llE
-Usando apoio do Google Gemini IA Studios
+Inspiração: Miyauti / https://www.youtube.com/@Miyauti / Shogum <br>
+Primeiro noção de organização e sistemas: https://www.youtube.com/watch?v=Lc6h-Ks1llE<br>
+Usando apoio do Google Gemini IA Studios<br><br>
 
+Sistemas de Produção
+-
 IDE Visual Studio Code
 Linguagem Principal Python
 LLM Local Ollama
